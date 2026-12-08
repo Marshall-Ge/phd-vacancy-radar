@@ -1,14 +1,14 @@
 {
   "version": 1,
   "created_at": "2026-10-25T14:26:53+00:00",
-  "last_check_at": "2026-12-07T14:31:31+00:00",
-  "last_success_at": "2026-12-07T14:31:31+00:00",
+  "last_check_at": "2026-12-08T03:54:52+00:00",
+  "last_success_at": "2026-12-08T03:54:52+00:00",
   "last_digest_at": "2026-12-06T14:57:35+00:00",
   "last_alert_at": {
     "new_items": "2026-11-19T17:52:07+00:00"
   },
   "stats": {
-    "runs": 76,
+    "runs": 77,
     "digests": 6,
     "alerts": 7,
     "failures": 0
@@ -88,6 +88,6 @@
       "Fully funded PhD Positions in Business and Management at Rotterdam School of Management, Erasmus University (RSM)"
     ],
     "top_awards": [],
-    "checked_at": "2026-12-07T14:31:31.584048+00:00"
+    "checked_at": "2026-12-08T03:54:52.149233+00:00"
   }
 }
