@@ -1,15 +1,15 @@
 {
   "version": 1,
   "created_at": "2026-10-25T14:26:53+00:00",
-  "last_check_at": "2026-12-11T10:45:07+00:00",
-  "last_success_at": "2026-12-11T10:45:07+00:00",
-  "last_digest_at": "2026-12-06T14:57:35+00:00",
+  "last_check_at": "2026-12-12T03:54:36+00:00",
+  "last_success_at": "2026-12-12T03:54:36+00:00",
+  "last_digest_at": "2026-12-12T03:54:36+00:00",
   "last_alert_at": {
     "new_items": "2026-12-11T10:45:07+00:00"
   },
   "stats": {
-    "runs": 83,
-    "digests": 6,
+    "runs": 84,
+    "digests": 7,
     "alerts": 9,
     "failures": 0
   },
@@ -82,16 +82,16 @@
   "first_run_done": true,
   "paused": false,
   "last_snapshot": {
-    "positions": 17,
+    "positions": 18,
     "awards": 0,
     "top_positions": [
+      "Fully funded PhD positions in Marketing Management at Rotterdam School of Management, Erasmus University (RSM)",
       "PhD candidate in Information Systems at Tilburg University CentER Graduate School of Business",
       "PhD Position in Computational Platforms for Advanced Motion Control",
       "PhD Programme in Accounting, Economics, Finance and Management",
-      "Fully funded PhD Positions in Organisational Behaviour, Human Resource Management and Sustainability and Management at Rotterdam School of Management, Erasmus University (RSM)",
-      "PhD Programme in Accounting and Finance"
+      "Fully funded PhD Positions in Organisational Behaviour, Human Resource Management and Sustainability and Management at Rotterdam School of Management, Erasmus University (RSM)"
     ],
     "top_awards": [],
-    "checked_at": "2026-12-11T10:45:07.684801+00:00"
+    "checked_at": "2026-12-12T03:54:36.477144+00:00"
   }
 }
