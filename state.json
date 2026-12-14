@@ -1,14 +1,14 @@
 {
   "version": 1,
   "created_at": "2026-10-25T14:26:53+00:00",
-  "last_check_at": "2026-12-14T00:23:05+00:00",
-  "last_success_at": "2026-12-14T00:23:05+00:00",
+  "last_check_at": "2026-12-14T15:06:09+00:00",
+  "last_success_at": "2026-12-14T15:06:09+00:00",
   "last_digest_at": "2026-12-12T03:54:36+00:00",
   "last_alert_at": {
     "new_items": "2026-12-11T10:45:07+00:00"
   },
   "stats": {
-    "runs": 87,
+    "runs": 88,
     "digests": 7,
     "alerts": 9,
     "failures": 0
@@ -56,7 +56,9 @@
     "jobsacuk:/job/DTS383/phd-studentship-development-of-a-digital-twin-for-smart-sustainable-steel-section-production": "2026-11-20T07:56:10+00:00",
     "VU:https://werkenbij.vu.nl/vacatures/promovendus-ethiekondersteuning-in-de-militaire-gezondheidszorg-amsterdam-1345361": "2026-11-25T20:58:34+00:00",
     "academictransfer:366278": "2026-12-10T04:57:49+00:00",
-    "academictransfer:366339": "2026-12-11T10:45:07+00:00"
+    "academictransfer:366339": "2026-12-11T10:45:07+00:00",
+    "jobsacuk:/job/DTY797/phd-studentship-auditing-access-control-in-agentic-systems": "2026-12-14T15:06:09+00:00",
+    "VU:https://werkenbij.vu.nl/vacatures/phd-designing-resilient-sourcing-contracting-for-pharmaceutical-supply-chains-amsterdam-1369946": "2026-12-14T15:06:09+00:00"
   },
   "seen_awards": {},
   "alerted": {
@@ -82,16 +84,16 @@
   "first_run_done": true,
   "paused": false,
   "last_snapshot": {
-    "positions": 19,
+    "positions": 15,
     "awards": 0,
     "top_positions": [
-      "Fully funded PhD Positions in Business Processes, Logistics & Information Systems at Rotterdam School of Management, Erasmus University (RSM)",
-      "Fully funded PhD positions in Marketing Management at Rotterdam School of Management, Erasmus University (RSM)",
       "PhD candidate in Information Systems at Tilburg University CentER Graduate School of Business",
-      "PhD Position in Computational Platforms for Advanced Motion Control",
-      "PhD Programme in Accounting, Economics, Finance and Management"
+      "PhD Programme in Accounting, Economics, Finance and Management",
+      "PhD Programme in Accounting and Finance",
+      "PhD Studentships in Business & Management",
+      "PhD in Economics and Finance"
     ],
     "top_awards": [],
-    "checked_at": "2026-12-14T00:23:05.029591+00:00"
+    "checked_at": "2026-12-14T15:06:09.612856+00:00"
   }
 }
