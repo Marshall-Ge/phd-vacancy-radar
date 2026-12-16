@@ -1,16 +1,16 @@
 {
   "version": 1,
   "created_at": "2026-10-25T14:26:53+00:00",
-  "last_check_at": "2026-12-15T12:21:54+00:00",
-  "last_success_at": "2026-12-15T12:21:54+00:00",
+  "last_check_at": "2026-12-16T06:14:54+00:00",
+  "last_success_at": "2026-12-16T06:14:54+00:00",
   "last_digest_at": "2026-12-12T03:54:36+00:00",
   "last_alert_at": {
-    "new_items": "2026-12-11T10:45:07+00:00"
+    "new_items": "2026-12-16T06:14:54+00:00"
   },
   "stats": {
-    "runs": 89,
+    "runs": 90,
     "digests": 7,
-    "alerts": 9,
+    "alerts": 10,
     "failures": 0
   },
   "seen_positions": {
@@ -58,7 +58,8 @@
     "academictransfer:366278": "2026-12-10T04:57:49+00:00",
     "academictransfer:366339": "2026-12-11T10:45:07+00:00",
     "jobsacuk:/job/DTY797/phd-studentship-auditing-access-control-in-agentic-systems": "2026-12-14T15:06:09+00:00",
-    "VU:https://werkenbij.vu.nl/vacatures/phd-designing-resilient-sourcing-contracting-for-pharmaceutical-supply-chains-amsterdam-1369946": "2026-12-14T15:06:09+00:00"
+    "VU:https://werkenbij.vu.nl/vacatures/phd-designing-resilient-sourcing-contracting-for-pharmaceutical-supply-chains-amsterdam-1369946": "2026-12-14T15:06:09+00:00",
+    "academictransfer:366483": "2026-12-16T06:14:54+00:00"
   },
   "seen_awards": {},
   "alerted": {
@@ -79,7 +80,8 @@
     "jobsacuk:/job/DTP311/phd-studentship-in-finance": "2026-11-19T17:52:07.443668+00:00",
     "academictransfer:365744": "2026-11-19T17:52:07.443668+00:00",
     "academictransfer:366278": "2026-12-10T04:57:49.673274+00:00",
-    "academictransfer:366339": "2026-12-11T10:45:07.684801+00:00"
+    "academictransfer:366339": "2026-12-11T10:45:07.684801+00:00",
+    "academictransfer:366483": "2026-12-16T06:14:54.885526+00:00"
   },
   "first_run_done": true,
   "paused": false,
@@ -94,6 +96,6 @@
       "PhD in Economics and Finance"
     ],
     "top_awards": [],
-    "checked_at": "2026-12-15T12:21:54.423846+00:00"
+    "checked_at": "2026-12-16T06:14:54.885526+00:00"
   }
 }
