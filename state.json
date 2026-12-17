@@ -1,14 +1,14 @@
 {
   "version": 1,
   "created_at": "2026-10-25T14:26:53+00:00",
-  "last_check_at": "2026-12-17T11:23:04+00:00",
-  "last_success_at": "2026-12-17T11:23:04+00:00",
+  "last_check_at": "2026-12-17T17:29:04+00:00",
+  "last_success_at": "2026-12-17T17:29:04+00:00",
   "last_digest_at": "2026-12-17T04:05:18+00:00",
   "last_alert_at": {
     "new_items": "2026-12-16T23:40:06+00:00"
   },
   "stats": {
-    "runs": 94,
+    "runs": 95,
     "digests": 8,
     "alerts": 11,
     "failures": 0
@@ -60,7 +60,8 @@
     "jobsacuk:/job/DTY797/phd-studentship-auditing-access-control-in-agentic-systems": "2026-12-14T15:06:09+00:00",
     "VU:https://werkenbij.vu.nl/vacatures/phd-designing-resilient-sourcing-contracting-for-pharmaceutical-supply-chains-amsterdam-1369946": "2026-12-14T15:06:09+00:00",
     "academictransfer:366483": "2026-12-16T06:14:54+00:00",
-    "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-field-marketing-department-marketing": "2026-12-16T23:40:06+00:00"
+    "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-field-marketing-department-marketing": "2026-12-16T23:40:06+00:00",
+    "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarships-economics": "2026-12-17T17:29:04+00:00"
   },
   "seen_awards": {},
   "alerted": {
@@ -88,7 +89,7 @@
   "first_run_done": true,
   "paused": false,
   "last_snapshot": {
-    "positions": 16,
+    "positions": 17,
     "awards": 0,
     "top_positions": [
       "PhD candidate in Information Systems at Tilburg University CentER Graduate School of Business",
@@ -98,6 +99,6 @@
       "PhD Studentships in Business & Management"
     ],
     "top_awards": [],
-    "checked_at": "2026-12-17T11:23:04.426275+00:00"
+    "checked_at": "2026-12-17T17:29:04.984683+00:00"
   }
 }
