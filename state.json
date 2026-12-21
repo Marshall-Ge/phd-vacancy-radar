@@ -1,16 +1,16 @@
 {
   "version": 1,
   "created_at": "2026-10-25T14:26:53+00:00",
-  "last_check_at": "2026-12-21T08:13:13+00:00",
-  "last_success_at": "2026-12-21T08:13:13+00:00",
+  "last_check_at": "2026-12-21T18:28:17+00:00",
+  "last_success_at": "2026-12-21T18:28:17+00:00",
   "last_digest_at": "2026-12-17T04:05:18+00:00",
   "last_alert_at": {
-    "new_items": "2026-12-16T23:40:06+00:00"
+    "new_items": "2026-12-21T18:28:17+00:00"
   },
   "stats": {
-    "runs": 105,
+    "runs": 106,
     "digests": 8,
-    "alerts": 11,
+    "alerts": 12,
     "failures": 0
   },
   "seen_positions": {
@@ -62,7 +62,8 @@
     "academictransfer:366483": "2026-12-16T06:14:54+00:00",
     "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-field-marketing-department-marketing": "2026-12-16T23:40:06+00:00",
     "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarships-economics": "2026-12-17T17:29:04+00:00",
-    "RUG:https://werkenbij.rug.nl/vacature/two-phd-positions-on-formal-models-of-social-networks-and-collective-intelligence-2744/?lang=en": "2026-12-21T08:13:13+00:00"
+    "RUG:https://werkenbij.rug.nl/vacature/two-phd-positions-on-formal-models-of-social-networks-and-collective-intelligence-2744/?lang=en": "2026-12-21T08:13:13+00:00",
+    "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027": "2026-12-21T18:28:17+00:00"
   },
   "seen_awards": {},
   "alerted": {
@@ -85,21 +86,22 @@
     "academictransfer:366278": "2026-12-10T04:57:49.673274+00:00",
     "academictransfer:366339": "2026-12-11T10:45:07.684801+00:00",
     "academictransfer:366483": "2026-12-16T06:14:54.885526+00:00",
-    "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-field-marketing-department-marketing": "2026-12-16T23:40:06.682371+00:00"
+    "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-field-marketing-department-marketing": "2026-12-16T23:40:06.682371+00:00",
+    "CBS:https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027": "2026-12-21T18:28:17.319435+00:00"
   },
   "first_run_done": true,
   "paused": false,
   "last_snapshot": {
-    "positions": 18,
+    "positions": 19,
     "awards": 0,
     "top_positions": [
       "PhD candidate in Information Systems at Tilburg University CentER Graduate School of Business",
       "PhD Scholarship in the Field of Marketing at the Department of Marketing at Copenhagen Business School",
       "PhD Programme in Accounting, Economics, Finance and Management",
-      "PhD Programme in Accounting and Finance",
-      "PhD Studentships in Business & Management"
+      "PhD in Department of Strategy and Innovation 2027",
+      "PhD Programme in Accounting and Finance"
     ],
     "top_awards": [],
-    "checked_at": "2026-12-21T08:13:13.734111+00:00"
+    "checked_at": "2026-12-21T18:28:17.319435+00:00"
   }
 }
