@@ -1,14 +1,14 @@
 {
   "version": 1,
   "created_at": "2026-10-25T14:26:53+00:00",
-  "last_check_at": "2026-12-25T16:58:01+00:00",
-  "last_success_at": "2026-12-25T16:58:01+00:00",
+  "last_check_at": "2026-12-26T01:57:13+00:00",
+  "last_success_at": "2026-12-26T01:57:13+00:00",
   "last_digest_at": "2026-12-22T08:17:24+00:00",
   "last_alert_at": {
     "new_items": "2026-12-23T08:07:37+00:00"
   },
   "stats": {
-    "runs": 118,
+    "runs": 119,
     "digests": 9,
     "alerts": 13,
     "failures": 0
@@ -104,6 +104,6 @@
       "PhD Programme in Accounting and Finance"
     ],
     "top_awards": [],
-    "checked_at": "2026-12-25T16:58:01.237261+00:00"
+    "checked_at": "2026-12-26T01:57:13.930051+00:00"
   }
 }
